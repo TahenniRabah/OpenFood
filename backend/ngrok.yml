@@ -1,0 +1,9 @@
+version: "2"
+authtoken: 3AtHeSCB53Qlx7ux514QmSnsAeT_7XNdXbtqMYyn9ZRJYP6TM
+tunnels:
+  frontend:
+    proto: http
+    addr: 5173
+  backend:
+    proto: http
+    addr: 8080
